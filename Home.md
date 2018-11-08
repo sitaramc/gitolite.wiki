@@ -29,6 +29,8 @@ more than about once in a few months, and I don't like the pseudo-email
 interface; it is not an adequate substitute for email.  The only guaranteed
 way to contact me is as given in the previous paragraph.
 
+[Update 2018-11-08: If you're unwilling to join the mailing list, you can still send me direct mail if it's something simple, obvious, or quick.  But if the issue needs multiple mails and/or some discussion, I prefer the mailing list.)
+
 **IRC**: IRC is fine if you're willing to stick around till someone responds.
 Even then, if the question is likely to affect others or has long term
 "searchable" value, I may ask you to post to the mailing list.
