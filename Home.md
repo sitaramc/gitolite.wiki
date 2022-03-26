@@ -95,7 +95,7 @@ and I believe I have an implicit obligation to deal with them.
 
 ----
 
-[contact]: http://sitaramc.github.com/gitolite/index.html#contactsupport
+[contact]: https://github.com/sitaramc/gitolite#contactsupport
 
 <!--
 vim:ft=markdown:
